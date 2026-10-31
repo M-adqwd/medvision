@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedVision · 医学影像模型平台</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand">
+      <h1>MedVision</h1>
+      <span>医学影像模型平台</span>
+    </div>
+    <nav class="rail-nav" id="nav">
+      <a data-r="overview">概览</a>
+      <a data-r="data">数据集<em id="n-ds"></em></a>
+      <a data-r="train">训练<em id="n-run"></em></a>
+      <a data-r="eval">评估</a>
+      <a data-r="models">模型<em id="n-mdl"></em></a>
+    </nav>
+    <div class="rail-foot">
+      <div>v1.0 · CPU</div>
+      <div id="f-status">连接中</div>
+      <a href="#" id="logout" style="display:inline-block;margin-top:10px;font-size:11px;color:#8C8A85;border-bottom:1px solid #E3E1DC">退出登录</a>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <h2 id="page-title">概览</h2>
+      <div class="meta" id="page-meta"></div>
+    </header>
+    <section class="view" id="view"></section>
+  </main>
+</div>
+<div id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>

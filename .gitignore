@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 运行产物：权重、日志、缓存、数据库
+runs/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.pt
+*.pth
+*.onnx
+
+# 本地密钥与口令，永远不进仓库
+.env
+.env.*
+.server_auth
+*.pem
+*.key
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
